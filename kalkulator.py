@@ -16,3 +16,4 @@ elif h == "**":
     print(round(resultat,3))
 else:
     print("feil variabel")
+
