@@ -4,19 +4,14 @@ opperasjon=str(input("ka du skal:,+,-,*,**,/"))
 
 if opperasjon == "+":
     resultat= nummber1+nummber2
-    print(round(resultat,3))
 elif opperasjon == "-":
     resultat = nummber1 - nummber2
-    print(round(resultat,3))
 elif opperasjon == "*":
     resultat = nummber1 * nummber2
-    print(round(resultat,3))
 elif opperasjon == "**":
     resultat = nummber1 ** nummber2
-    print(round(resultat,3))
 elif opperasjon == "/":
     resultat = nummber1 / nummber2
-    print(round(resultat,3))
 else:
     print("feil variabel")
-
+print(nummber1, opperasjon, nummber2,"=", resultat)
