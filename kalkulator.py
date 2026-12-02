@@ -1,20 +1,24 @@
-kal=str(input("vil du kalkulere? ja/nei"))
+kal="ja"
 while kal == "ja":
-    nummber1=float(input("skriv et tall"))
-    nummber2=float(input("skriv mæ enda et tall"))
-    opperasjon=str(input("ka du skal:,+,-,*,**,/"))
+    kal=str(input("vil du kalkulere? ja/nei "))
+    if kal == "nei":
+        print("hade din jævela trygdesnylter")
+        break
+    nummer1=float(input("skriv et tall "))
+    nummer2=float(input("skriv mæ enda et tall "))
+    opperasjon=str(input("ka du skal:,+,-,*,**,/ "))
 
     if opperasjon == "+":
-        resultat= nummber1+nummber2
+        resultat= nummer1+nummer2
     elif opperasjon == "-":
-        resultat = nummber1 - nummber2
+        resultat = nummer1 - nummer2
     elif opperasjon == "*":
-        resultat = nummber1 * nummber2
+        resultat = nummer1 * nummer2
     elif opperasjon == "**":
-        resultat = nummber1 ** nummber2
+        resultat = nummer1 ** nummer2
     elif opperasjon == "/":
-        resultat = nummber1 / nummber2
+        resultat = nummer1 / nummer2
     else:
         print("feil variabel")
-    print(nummber1, opperasjon, nummber2,"=", resultat)
+    print(nummer1, opperasjon, nummer2,"=", resultat)
     
