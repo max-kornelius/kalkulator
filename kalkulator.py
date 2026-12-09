@@ -2,7 +2,7 @@ kal="ja"
 while kal == "ja":
     kal=str(input("vil du kalkulere? ja/nei "))
     if kal == "nei":
-        print("hade din jævela trygdesnylter")
+        print("hade din unike person")
         break
     nummer1=float(input("skriv et tall "))
     opperasjon=str(input("ka du skal:,+,-,*,**,/,% "))
@@ -20,7 +20,7 @@ while kal == "ja":
     elif opperasjon == "/":
         resultat = nummer1 / nummer2
     elif opperasjon == "%":
-        resultat = nummer1 * 100 / nummer2 
+        resultat = nummer1 *  nummer2 / 100
     else:
         print("feil variabel")
     print(nummer1, opperasjon, nummer2,"=", resultat)
