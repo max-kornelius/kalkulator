@@ -24,4 +24,5 @@ while kal == "ja":# definerer kal i while løkka
     else:
         print("its busy lil bro not akseptabel opperasjon try again")#feil melding om det er skrevet en uakseptabell opperasjon
     print(nummer1, opperasjon, nummer2,"=", resultat)#printer ut resultatet av kalkuleringa
+    #æ håper at dok lik koden min
     
